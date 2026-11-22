@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://twodiamondsstudio.com/</loc></url>
-<url><loc>https://twodiamondsstudio.com/ordnerei/</loc></url>
-<url><loc>https://twodiamondsstudio.com/support/</loc></url>
-<url><loc>https://twodiamondsstudio.com/datenschutz/</loc></url>
-<url><loc>https://twodiamondsstudio.com/impressum/</loc></url>
-<url><loc>https://twodiamondsstudio.com/en/</loc></url>
-<url><loc>https://twodiamondsstudio.com/en/ordnerei/</loc></url>
-<url><loc>https://twodiamondsstudio.com/en/support/</loc></url>
-<url><loc>https://twodiamondsstudio.com/en/privacy/</loc></url>
-<url><loc>https://twodiamondsstudio.com/en/imprint/</loc></url>
-<url><loc>https://twodiamondsstudio.com/projekte/strommix/</loc></url>
-<url><loc>https://twodiamondsstudio.com/projekte/mondjahr/</loc></url>
-<url><loc>https://twodiamondsstudio.com/projekte/countdown/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://twodiamondsstudio.com/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/"/></url>
+<url><loc>https://twodiamondsstudio.com/en/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/"/></url>
+<url><loc>https://twodiamondsstudio.com/ordnerei/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/ordnerei/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/ordnerei/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/ordnerei/"/></url>
+<url><loc>https://twodiamondsstudio.com/en/ordnerei/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/ordnerei/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/ordnerei/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/ordnerei/"/></url>
+<url><loc>https://twodiamondsstudio.com/support/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/support/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/support/"/></url>
+<url><loc>https://twodiamondsstudio.com/en/support/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/support/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/support/"/></url>
+<url><loc>https://twodiamondsstudio.com/datenschutz/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/datenschutz/"/></url>
+<url><loc>https://twodiamondsstudio.com/en/privacy/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/datenschutz/"/></url>
+<url><loc>https://twodiamondsstudio.com/impressum/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/impressum/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/imprint/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/impressum/"/></url>
+<url><loc>https://twodiamondsstudio.com/en/imprint/</loc><lastmod>2026-11-22</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://twodiamondsstudio.com/impressum/"/><xhtml:link rel="alternate" hreflang="en" href="https://twodiamondsstudio.com/en/imprint/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://twodiamondsstudio.com/impressum/"/></url>
+<url><loc>https://twodiamondsstudio.com/projekte/strommix/</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://twodiamondsstudio.com/projekte/mondjahr/</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://twodiamondsstudio.com/projekte/countdown/</loc><lastmod>2026-11-22</lastmod></url>
 </urlset>
