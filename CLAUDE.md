@@ -20,3 +20,11 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 - Keine Tracker, keine externen Schriften oder Bibliotheken (alles liegt lokal).
 - Handy zuerst: kein graues Tipp-Rechteck, Hover nur in `@media (hover:hover)`, gedrückte Zustände wie bei Apple (leicht kleiner bzw. gedimmt).
 - Vor dem Hochladen prüfen: HTML-Validierung, JSON-LD parsebar, Screenshots auf Handy- und Desktop-Breite ansehen.
+
+## Geplant (Entscheidungen vom 07.12.2026)
+1. Neue Angebotsseite `/leistungen/` (EN `/en/services/`), in Navigation, Fußzeile und Sitemap. Absender Two Diamonds Studio („wir“), Jan Wroblewski als Ansprechpartner mit Foto. Anrede auf dieser Seite „Sie“.
+2. Leistung „Websites für Unternehmen“: maßgeschneidert, keine Preise, stattdessen kostenloses Erstgespräch.
+3. Leistung „Hilfe bei Technik“ vor Ort: Jan kommt vorbei, behebt Technikprobleme und erklärt, wie es funktioniert. Seniorenfreundlich und authentisch formulieren. Nicht „Fachinstallation“ schreiben (klingt nach Elektroinstallation). Das kommende Programm „Frau Hemme“ noch nicht nennen.
+4. Dunkelmodus für die ganze Website, automatisch nach Systemeinstellung.
+5. Handy-Visitenkarte (Bild fürs iPhone, nicht ins Repository): „Jan Wroblewski“, „Web- & App-Entwickler · Marketing Manager“, QR-Code auf twodiamondsstudio.com/leistungen.
+

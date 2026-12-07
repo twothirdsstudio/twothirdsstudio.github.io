@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-07 11:25 – Claude
+- Ziel: Ausbau planen (Angebotsseite, Technik-Hilfe, Dunkelmodus, Handy-Visitenkarte).
+- Neu gemacht: Steckbrief mit Champ abgestimmt, Entscheidungen in CLAUDE.md unter „Geplant“ festgehalten. Noch nichts gebaut.
+- Stand: Offen sind Kontaktwege (Telefon/Mail/WhatsApp), Foto von Jan und Screenshot der Visitenkarte seines Vaters als Vorlage.
+- Nächster Schritt: Neuer Chat baut nach CLAUDE.md, zuerst grober Entwurf der Seite zum Antippen.
+
 ## 2026-12-07 11:05 – Claude
 - Ziel: Studio-Logo bei Google und im Browser statt Ordnerei-Icon; Tippen auf dem Handy ohne graues Rechteck.
 - Neu gemacht: Logo A im Kopf und Fuß aller Seiten; neues `assets/favicon.svg` (hell A, im Dunkelmodus D), `favicon.ico` (16/32/48), `assets/favicon-96.png`, `assets/favicon-192.png`, `assets/apple-touch-icon.png` (A auf hell), `assets/logo.svg` und `logo-512.png` auf A. Ordnerei-Seiten behalten das Ordnerei-Icon als Apple-Touch-Icon. Tipp-Markierung abgeschaltet, gedrückte Zustände (Links dimmen, Karten und Badge werden leicht kleiner), Hover nur noch mit Maus. CLAUDE.md und dieses Logbuch angelegt, beide in robots.txt gesperrt.
