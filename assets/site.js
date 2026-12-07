@@ -1,3 +1,6 @@
+// iOS Safari zeigt den Gedrueckt-Zustand (:active) nur, wenn ein Touch-Listener existiert.
+document.addEventListener('touchstart', function () {}, { passive: true });
+
 // Sanftes Einblenden beim Scrollen. Ohne JavaScript bleibt alles sichtbar.
 (function () {
   var root = document.documentElement;
