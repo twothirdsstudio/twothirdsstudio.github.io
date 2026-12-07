@@ -8,9 +8,9 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 
 ## Aufbau
 - Zweisprachig: Deutsch unter `/`, Englisch unter `/en/`. Jede Seite hat ihr Gegenstück (hreflang, Sitemap).
-- Seiten: Start (App-Hub), `ordnerei/`, `support/`, `datenschutz/` + `en/privacy/`, `impressum/` + `en/imprint/`, drei Projekte unter `projekte/`, eigene `404.html`.
+- Seiten: Start (App-Hub), `leistungen/` + `en/services/`, `ordnerei/`, `support/`, `datenschutz/` + `en/privacy/`, `impressum/` + `en/imprint/`, drei Projekte unter `projekte/`, eigene `404.html`.
 - Versteckte Weiterleitungen zum App Store (nie verlinken, nicht in die Sitemap): `uni/`, `tiktok/`, `karte/`.
-- Gemeinsames Aussehen in `assets/style.css` (Farben als Variablen in `:root`), Skript `assets/site.js`.
+- Gemeinsames Aussehen in `assets/style.css` (Farben nur als Variablen in `:root`, Dunkelmodus überschreibt sie in `@media (prefers-color-scheme:dark)`; keine festen Farben in Regeln), Skript `assets/site.js`.
 - HTML-Dateien sind einzeilig/kompakt; Änderungen am besten per Skript mit genauen Ersetzungen und Zählprüfung.
 
 ## Regeln
@@ -21,7 +21,7 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 - Handy zuerst: kein graues Tipp-Rechteck, Hover nur in `@media (hover:hover)`, gedrückte Zustände wie bei Apple (leicht kleiner bzw. gedimmt).
 - Vor dem Hochladen prüfen: HTML-Validierung, JSON-LD parsebar, Screenshots auf Handy- und Desktop-Breite ansehen.
 
-## Geplant (Entscheidungen vom 07.12.2026)
+## Entscheidungen vom 07.12.2026 (1, 2, 3, 4 umgesetzt; Telefon ist wichtigster Kontakt, kein WhatsApp; Technik-Hilfe in „wir“-Form, nicht „Jan kommt“)
 1. Neue Angebotsseite `/leistungen/` (EN `/en/services/`), in Navigation, Fußzeile und Sitemap. Absender Two Diamonds Studio („wir“), Jan Wroblewski als Ansprechpartner mit Foto. Anrede auf dieser Seite „Sie“.
 2. Leistung „Websites für Unternehmen“: maßgeschneidert, keine Preise, stattdessen kostenloses Erstgespräch.
 3. Leistung „Hilfe bei Technik“ vor Ort: Jan kommt vorbei, behebt Technikprobleme und erklärt, wie es funktioniert. Seniorenfreundlich und authentisch formulieren. Nicht „Fachinstallation“ schreiben (klingt nach Elektroinstallation). Das kommende Programm „Frau Hemme“ noch nicht nennen.

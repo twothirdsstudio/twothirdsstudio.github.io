@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-07 11:50 – Claude
+- Ziel: Angebotsseite und Dunkelmodus.
+- Neu gemacht: `/leistungen/` und `/en/services/` (Sie-Anrede, „wir“-Form, Websites für Unternehmen mit Ablauf in 4 Schritten und dieser Website als Beispiel, Hilfe bei Technik mit großer Schrift und Anruf-Knopf, Jan als Ansprechpartner mit Foto `assets/jan-*.webp`/`jan.jpg`), JSON-LD (ProfessionalService + 2 Services), in Navigation, Fußzeile und Sitemap mit hreflang. Dunkelmodus nach Systemeinstellung über Variablen in `:root` (feste Farben in style.css auf Variablen umgestellt), theme-color hell/dunkel auf allen Seiten, Logo im Kopf im Dunkeln weiß/blau. Projektseiten haben eigenes Aussehen und bleiben unverändert.
+- Stand: Online. Kein WhatsApp (Champ: erst mal ohne). Geprüft: vnu-Validierung ohne Fehler, JSON-LD parsebar, Screenshots Handy/Desktop hell/dunkel.
+- Nächster Schritt: Handy-Visitenkarte (PNG bzw. Wallet-Karte, nicht ins Repo).
+
 ## 2026-12-07 11:25 – Claude
 - Ziel: Ausbau planen (Angebotsseite, Technik-Hilfe, Dunkelmodus, Handy-Visitenkarte).
 - Neu gemacht: Steckbrief mit Champ abgestimmt, Entscheidungen in CLAUDE.md unter „Geplant“ festgehalten. Noch nichts gebaut.
