@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-15 22:50 – Claude
+- Ziel: Google Search Console einrichten (Champs Wunsch, über sein Chrome).
+- Neu gemacht: Property „URL-Präfix https://twodiamondsstudio.com/“ in Champs Google-Konto, bestätigt per Datei `google7fd2ba7eada61415.html` (nicht löschen). Indexierung der Startseite beantragt, `sitemap.xml` eingereicht.
+- Stand: Google crawlt neu; Titel meist in Tagen, Favicon bis zu einigen Wochen.
+- Nächster Schritt: In ein paar Tagen Sitemap-Status und Suchergebnis prüfen.
+
 ## 2026-12-15 22:30 – Claude
 - Ziel: Google zeigt noch Ordnerei-Symbol und alten Titel.
 - Neu gemacht: Studio-Symbol als PNG mit hellem Hintergrund `assets/icon-192.png`/`icon-512.png` (für Google-Suchergebnisse, die runde Ausschnitte zeigen), `site.webmanifest`, beides auf allen Seiten verlinkt. Alte Favicons waren schon seit 07.12. das Studio-Logo; das Ordnerei-Symbol bei Google ist Googles alter Zwischenspeicher.
