@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-15 22:30 – Claude
+- Ziel: Google zeigt noch Ordnerei-Symbol und alten Titel.
+- Neu gemacht: Studio-Symbol als PNG mit hellem Hintergrund `assets/icon-192.png`/`icon-512.png` (für Google-Suchergebnisse, die runde Ausschnitte zeigen), `site.webmanifest`, beides auf allen Seiten verlinkt. Alte Favicons waren schon seit 07.12. das Studio-Logo; das Ordnerei-Symbol bei Google ist Googles alter Zwischenspeicher.
+- Stand: Online. Google übernimmt Symbol und Titel erst nach erneutem Crawlen; beschleunigen über Search Console (Domain bestätigen, Startseite „Indexierung beantragen“).
+- Nächster Schritt: Champ richtet Search Console ein, danach Demo-Websites.
+
 ## 2026-12-15 21:30 – Claude
 - Ziel: Website auf Webdesign als Hauptleistung umbauen, Technik-Hilfe raus.
 - Neu gemacht: Startseite DE/EN neu (Hero „Websites nach Maß. Für Ihr Unternehmen.“, zwei Leistungskarten, Beispiele mit 2 Demo-Platzhaltern plus dieser Website, Ablauf in 4 Schritten, Werkstatt mit Ordnerei und Projekten, Kontakt mit Jan). `/leistungen/` und `/en/services/`: Technik-Abschnitt ersetzt durch „Software nach Maß“, Meta, JSON-LD und Vorschaubilder neu. Navigation und Fußzeile auf allen Seiten neu, 404 verlinkt Leistungen. Smart App Banner von der Startseite entfernt (bleibt auf Ordnerei-Seiten). Nicht mehr genutzte CSS-Regeln (.easy, .call, .huge) entfernt.
