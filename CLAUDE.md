@@ -35,3 +35,4 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 3. Startseite richtet sich an Unternehmen (Sie-Anrede). Navigation: Leistungen, Beispiele, Apps, Kontakt; Support nur noch in der Fußzeile.
 4. Platz für 2 Demo-Websites unter `/#beispiele` (Kacheln `#demo-1`, `#demo-2`, „Bald hier“). Wenn eine Demo fertig ist: Kachel durch Link-Kachel mit Bild ersetzen, Kennzeichnung „Demo-Website“ beibehalten. Demos nie als echte Kundenprojekte ausgeben, keine erfundenen Referenzen.
 5. Vorschaubilder: `assets/og.png` (DE) und `assets/og-en.png` (EN) mit „Websites nach Maß“.
+- `google7fd2ba7eada61415.html` bestätigt die Google Search Console (URL-Präfix https://twodiamondsstudio.com/). Nie löschen.
