@@ -8,7 +8,7 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 
 ## Aufbau
 - Zweisprachig: Deutsch unter `/`, Englisch unter `/en/`. Jede Seite hat ihr Gegenstück (hreflang, Sitemap).
-- Seiten: Start (App-Hub), `leistungen/` + `en/services/`, `ordnerei/`, `support/`, `datenschutz/` + `en/privacy/`, `impressum/` + `en/imprint/`, drei Projekte unter `projekte/`, eigene `404.html`.
+- Seiten: Start (Studio-Startseite: Leistungen, Beispiele, Ablauf, Werkstatt mit Apps/Projekten, Kontakt), `leistungen/` + `en/services/`, `ordnerei/`, `support/`, `datenschutz/` + `en/privacy/`, `impressum/` + `en/imprint/`, drei Projekte unter `projekte/`, eigene `404.html`.
 - Versteckte Weiterleitungen zum App Store (nie verlinken, nicht in die Sitemap): `uni/`, `tiktok/`, `karte/`.
 - Gemeinsames Aussehen in `assets/style.css` (Farben nur als Variablen in `:root`, Dunkelmodus überschreibt sie in `@media (prefers-color-scheme:dark)`; keine festen Farben in Regeln), Skript `assets/site.js`.
 - HTML-Dateien sind einzeilig/kompakt; Änderungen am besten per Skript mit genauen Ersetzungen und Zählprüfung.
@@ -24,7 +24,14 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 ## Entscheidungen vom 07.12.2026 (1, 2, 3, 4 umgesetzt; Telefon ist wichtigster Kontakt, kein WhatsApp; Technik-Hilfe in „wir“-Form, nicht „Jan kommt“)
 1. Neue Angebotsseite `/leistungen/` (EN `/en/services/`), in Navigation, Fußzeile und Sitemap. Absender Two Diamonds Studio („wir“), Jan Wroblewski als Ansprechpartner mit Foto. Anrede auf dieser Seite „Sie“.
 2. Leistung „Websites für Unternehmen“: maßgeschneidert, keine Preise, stattdessen kostenloses Erstgespräch.
-3. Leistung „Hilfe bei Technik“ vor Ort: Jan kommt vorbei, behebt Technikprobleme und erklärt, wie es funktioniert. Seniorenfreundlich und authentisch formulieren. Nicht „Fachinstallation“ schreiben (klingt nach Elektroinstallation). Das kommende Programm „Frau Hemme“ noch nicht nennen.
+3. ~~Leistung „Hilfe bei Technik“ vor Ort~~ (am 15.12.2026 entfernt, siehe unten): Jan kommt vorbei, behebt Technikprobleme und erklärt, wie es funktioniert. Seniorenfreundlich und authentisch formulieren. Nicht „Fachinstallation“ schreiben (klingt nach Elektroinstallation). Das kommende Programm „Frau Hemme“ noch nicht nennen.
 4. Dunkelmodus für die ganze Website, automatisch nach Systemeinstellung.
 5. Handy-Visitenkarte (Bild fürs iPhone, nicht ins Repository): „Jan Wroblewski“, „Web- & App-Entwickler · Marketing Manager“, QR-Code auf twodiamondsstudio.com/leistungen.
 
+
+## Entscheidungen vom 15.12.2026 (umgesetzt)
+1. „Hilfe bei Technik“ (Geräte einrichten für ältere Leute) ist komplett raus, DE und EN. Nicht wieder einbauen.
+2. Hauptleistung: Websites für Unternehmen. Zweite Leistung: „Software nach Maß“ (EN „Custom software“): interne Werkzeuge und Automatisierungen für Betriebe, Anker `#software`.
+3. Startseite richtet sich an Unternehmen (Sie-Anrede). Navigation: Leistungen, Beispiele, Apps, Kontakt; Support nur noch in der Fußzeile.
+4. Platz für 2 Demo-Websites unter `/#beispiele` (Kacheln `#demo-1`, `#demo-2`, „Bald hier“). Wenn eine Demo fertig ist: Kachel durch Link-Kachel mit Bild ersetzen, Kennzeichnung „Demo-Website“ beibehalten. Demos nie als echte Kundenprojekte ausgeben, keine erfundenen Referenzen.
+5. Vorschaubilder: `assets/og.png` (DE) und `assets/og-en.png` (EN) mit „Websites nach Maß“.

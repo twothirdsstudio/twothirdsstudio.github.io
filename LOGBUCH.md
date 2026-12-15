@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-15 21:30 – Claude
+- Ziel: Website auf Webdesign als Hauptleistung umbauen, Technik-Hilfe raus.
+- Neu gemacht: Startseite DE/EN neu (Hero „Websites nach Maß. Für Ihr Unternehmen.“, zwei Leistungskarten, Beispiele mit 2 Demo-Platzhaltern plus dieser Website, Ablauf in 4 Schritten, Werkstatt mit Ordnerei und Projekten, Kontakt mit Jan). `/leistungen/` und `/en/services/`: Technik-Abschnitt ersetzt durch „Software nach Maß“, Meta, JSON-LD und Vorschaubilder neu. Navigation und Fußzeile auf allen Seiten neu, 404 verlinkt Leistungen. Smart App Banner von der Startseite entfernt (bleibt auf Ordnerei-Seiten). Nicht mehr genutzte CSS-Regeln (.easy, .call, .huge) entfernt.
+- Stand: Online. Geprüft: vnu ohne Fehler, JSON-LD parsebar, Screenshots Handy/Desktop hell/dunkel.
+- Nächster Schritt: 2 Demo-Websites bauen (Champ besorgt Higgsfield für Bilder), dann Platzhalter ersetzen.
+
 ## 2026-12-07 11:50 – Claude
 - Ziel: Angebotsseite und Dunkelmodus.
 - Neu gemacht: `/leistungen/` und `/en/services/` (Sie-Anrede, „wir“-Form, Websites für Unternehmen mit Ablauf in 4 Schritten und dieser Website als Beispiel, Hilfe bei Technik mit großer Schrift und Anruf-Knopf, Jan als Ansprechpartner mit Foto `assets/jan-*.webp`/`jan.jpg`), JSON-LD (ProfessionalService + 2 Services), in Navigation, Fußzeile und Sitemap mit hreflang. Dunkelmodus nach Systemeinstellung über Variablen in `:root` (feste Farben in style.css auf Variablen umgestellt), theme-color hell/dunkel auf allen Seiten, Logo im Kopf im Dunkeln weiß/blau. Projektseiten haben eigenes Aussehen und bleiben unverändert.
