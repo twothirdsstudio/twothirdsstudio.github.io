@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-18 17:00 – Claude
+- Ziel: Auffindbar unter „Two Diamonds Studio“, „TDS“ und Schreibvarianten.
+- Neu gemacht: JSON-LD `alternateName` (TDS, Two Diamonds, TwoDiamondsStudio, twodiamondsstudio) am Studio; `WebSite`-Eintrag mit Namen/alternateName auf Start DE/EN wieder ergänzt (Googles Website-Name). Fußzeile „© 2026 Two Diamonds Studio (TDS)“ auf allen Seiten. Indexierung der Startseite neu beantragt.
+- Stand: Online. „TDS“ allein ist ein sehr verbreitetes Kürzel, dafür sind gute Plätze nicht realistisch; „TDS Delmenhorst“ o. Ä. eher.
+- Nächster Schritt: Demo 2.
+
 ## 2026-12-18 14:45 – Claude
 - Ziel: Champs Demo „Blumen Amélie“ in Slot Demo 1 bringen.
 - Neu gemacht: `demos/blumen-amelie/` aus Champs einzelner HTML-Datei (Bilder und Schriften aus base64 in Dateien ausgelagert, `noindex`, Demo-Hinweis unten links). Kachel `#demo-1` auf Start DE/EN verlinkt mit Vorschaubild `assets/projekte/blumen-amelie*`; Einleitung „Beispiele“ sagt jetzt, dass die Betriebe erfunden sind.
