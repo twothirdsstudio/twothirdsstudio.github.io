@@ -231,3 +231,10 @@ a:active,summary:active{opacity:.55;transition-duration:0s}
 @media (prefers-reduced-motion:reduce){.svc-card{transition:none}.svc-card:active{scale:none}}
 .demo .ph{padding:0;flex:none;flex-direction:row;gap:0}
 .svc-card:first-child .ticks li::before{background-color:var(--card)}
+.svc-band .example{margin-top:28px}
+.example .go{margin-top:4px;padding-top:0}
+.app-more{margin-top:20px}
+.app-more picture{display:contents}
+.app-more img{aspect-ratio:8/5;flex:1 1 320px}
+.app-more div{flex:1 1 300px;padding:clamp(24px,4vw,40px)}
+.app-more .name{font-size:22px}

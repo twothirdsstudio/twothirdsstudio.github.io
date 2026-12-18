@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-18 14:10 – Claude
+- Ziel: Kartei (fertige Web-App, https://kartei-7a61b.web.app/) auf der Studio-Website unterbringen.
+- Neu gemacht: Kartei als zweite App unter „Apps“ auf der Startseite DE/EN (Karte mit Screenshot `assets/projekte/kartei*.jpg/webp`, „Web-App · Lernen“), in der Fußzeile unter Apps auf allen Seiten, und als eigenes Beispiel im Abschnitt „Software nach Maß“ auf `/leistungen/` und `/en/services/`.
+- Stand: Online. Geprüft: vnu ohne Fehler, Screenshots Handy/Desktop.
+- Nächster Schritt: Demo-Websites.
+
 ## 2026-12-15 22:50 – Claude
 - Ziel: Google Search Console einrichten (Champs Wunsch, über sein Chrome).
 - Neu gemacht: Property „URL-Präfix https://twodiamondsstudio.com/“ in Champs Google-Konto, bestätigt per Datei `google7fd2ba7eada61415.html` (nicht löschen). Indexierung der Startseite beantragt, `sitemap.xml` eingereicht.
