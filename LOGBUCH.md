@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-27 18:00 – Claude
+- Ziel: Auffindbar auch unter „Two Diamond Studio“, „2 Diamonds Studio“, „2 Diamond Studio“; „Beispiele“ aus dem Hauptmenü.
+- Neu gemacht: Schreibvarianten in allen JSON-LD `alternateName`-Listen ergänzt, Sitemap-Datum aktualisiert. Menüpunkt „Beispiele“/„Examples“ oben auf allen 13 Seiten entfernt (Abschnitt auf der Startseite und Link in der Fußzeile bleiben).
+- Stand: `alternateName` ist für Google nur ein Hinweis, keine Garantie für Platzierungen.
+- Nächster Schritt: Wieder einsetzen des Menüpunkts, wenn es mehr Beispiele gibt (Anleitung in CLAUDE.md).
+
 ## 2026-12-18 17:00 – Claude
 - Ziel: Auffindbar unter „Two Diamonds Studio“, „TDS“ und Schreibvarianten.
 - Neu gemacht: JSON-LD `alternateName` (TDS, Two Diamonds, TwoDiamondsStudio, twodiamondsstudio) am Studio; `WebSite`-Eintrag mit Namen/alternateName auf Start DE/EN wieder ergänzt (Googles Website-Name). Fußzeile „© 2026 Two Diamonds Studio (TDS)“ auf allen Seiten. Indexierung der Startseite neu beantragt.

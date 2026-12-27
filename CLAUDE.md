@@ -32,7 +32,7 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 ## Entscheidungen vom 15.12.2026 (umgesetzt)
 1. „Hilfe bei Technik“ (Geräte einrichten für ältere Leute) ist komplett raus, DE und EN. Nicht wieder einbauen.
 2. Hauptleistung: Websites für Unternehmen. Zweite Leistung: „Software nach Maß“ (EN „Custom software“): interne Werkzeuge und Automatisierungen für Betriebe, Anker `#software`.
-3. Startseite richtet sich an Unternehmen (Sie-Anrede). Navigation: Leistungen, Beispiele, Apps, Kontakt; Support nur noch in der Fußzeile.
+3. Startseite richtet sich an Unternehmen (Sie-Anrede). Navigation: Leistungen, Apps, Kontakt; Support nur noch in der Fußzeile. „Beispiele“ ist seit 27.12.2026 nicht mehr im Hauptmenü (Champ: noch zu wenige); Abschnitt `/#beispiele` und Link in der Fußzeile bleiben. Später wieder einsetzen: in `main-nav` aller Seiten nach Leistungen `<a href="/#beispiele">Beispiele</a>` bzw. `<a href="/en/#beispiele">Examples</a>`.
 4. Platz für 2 Demo-Websites unter `/#beispiele` (Kacheln `#demo-1`, `#demo-2`, „Bald hier“). Wenn eine Demo fertig ist: Kachel durch Link-Kachel mit Bild ersetzen, Kennzeichnung „Demo-Website“ beibehalten. Demos nie als echte Kundenprojekte ausgeben, keine erfundenen Referenzen.
 5. Vorschaubilder: `assets/og.png` (DE) und `assets/og-en.png` (EN) mit „Websites nach Maß“.
 - `google7fd2ba7eada61415.html` bestätigt die Google Search Console (URL-Präfix https://twodiamondsstudio.com/). Nie löschen.
