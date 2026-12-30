@@ -2,6 +2,12 @@
 
 Neuester Eintrag oben.
 
+## 2026-12-30 01:30 – Claude
+- Ziel: Champ findet die Website unter „Two Diamond Studio“ (ohne s) nicht auf Seite 1.
+- Gemessen (google.de, ohne Personalisierung `pws=0`): „2 diamond studio“, „2 diamonds studio“, „to diamond studio“ Platz 1; „two diamond studio“ nicht auf Seite 1 (vorn: doublediamond.studio), obwohl Google die Startseite mit `alternateName` am 27.12. gelesen hat.
+- Neu gemacht: Sichtbarer Satz mit den Schreibweisen unter „Kontakt“ auf Start DE/EN (`.name-note`), weitere Varianten im `alternateName` des Studios. Keine versteckten Texte und keine Extra-Seiten je Schreibweise (gegen Googles Spam-Regeln).
+- Nächster Schritt: In etwa einer Woche mit `pws=0` nachmessen. Google-Unternehmensprofil (macht Champ) dürfte zusätzlich helfen.
+
 ## 2026-12-27 18:00 – Claude
 - Ziel: Auffindbar auch unter „Two Diamond Studio“, „2 Diamonds Studio“, „2 Diamond Studio“; „Beispiele“ aus dem Hauptmenü.
 - Neu gemacht: Schreibvarianten in allen JSON-LD `alternateName`-Listen ergänzt, Sitemap-Datum aktualisiert. Menüpunkt „Beispiele“/„Examples“ oben auf allen 13 Seiten entfernt (Abschnitt auf der Startseite und Link in der Fußzeile bleiben).
