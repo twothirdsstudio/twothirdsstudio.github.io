@@ -44,3 +44,4 @@ Website von Champs Studio „Two Diamonds Studio“ unter https://twodiamondsstu
 1. Startseite wird die Reise „Wir bauen, was Sie sich vorstellen können.“ Die Betriebe in der Reise sind erfunden; das steht im Abschnitt Beispiele und muss dort bleiben.
 2. Dritte Leistung „Bei Google gefunden werden“ (EN „Get found on Google“), Anker `#google` auf `/leistungen/` und `/en/services/`: einmaliges Paket aus Google-Unternehmensprofil, Website fit für Google, Bewertungskarte mit QR-Code. Kein Abo, nie einen Platz in der Suche versprechen, kein Preis.
 3. Der Platzhalter „Bald hier“ (`#demo-2`) steht nicht mehr auf der Startseite. Demo 2 kommt als eigene Zeile unter `#beispiele` dazu, wenn sie fertig ist.
+4. „Split-Flap Countdown“ ist von den Startseiten genommen (Champ). Die Seite `projekte/countdown/` gibt es unter ihrer Adresse weiter.

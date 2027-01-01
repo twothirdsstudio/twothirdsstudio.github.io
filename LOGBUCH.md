@@ -2,13 +2,14 @@
 
 Neuester Eintrag oben.
 
-## 2027-01-01 – Claude (Zweig `claude/website-welten`, noch nicht veröffentlicht)
+## 2027-01-01 – Claude
 - Ziel: Die Startseite zeigt durch eine Reise beim Scrollen, was das Studio kann.
 - Neu gemacht: Startseite DE/EN als Reise durch fünf Welten (`assets/reise.css`, `reise.js`, `assets/reise/`), darunter Leistungen, Beispiele, Ablauf, Apps, Projekte, Kontakt. Dritte Leistung „Bei Google gefunden werden“ auf Start und Leistungen (DE/EN, auch in den JSON-LD-Angaben). Sitemap-Datum der vier Seiten.
 - Geprüft: HTML-Validierung, JSON-LD, interne Links und Anker, Handy- und Desktop-Breite in Chromium, keine fremden Adressen. Nicht auf einem echten iPhone geprüft.
 - Nach Champs iPhone-Test: Name und Menü verschwinden beim Scrollen (Zeichen bleibt), Texte direkter, Uhr kippt am Handy schräg ins Hochformat (`dreh`, `TILT` in `reise.js`), Überschriften passen sich dem Platz über dem Bild an (`fit`), auch bei vergrößerter Schrift.
 - Datenmenge bei ganzer Reise: Handy etwa 26 MB, großer Bildschirm etwa 44 MB, lädt in Etappen.
-- Nächster Schritt: Freigabe von Champ, dann nach `main`.
+- Split-Flap Countdown von den Startseiten genommen, Seite selbst bleibt erreichbar. Von Champ freigegeben und veröffentlicht.
+- Nächster Schritt: Ausrollen beim Scrollen am Handy flüssiger machen.
 
 ## 2026-12-30 01:30 – Claude
 - Ziel: Champ findet die Website unter „Two Diamond Studio“ (ohne s) nicht auf Seite 1.
