@@ -2,6 +2,13 @@
 
 Neuester Eintrag oben.
 
+## 2027-01-01 – Claude (Zweig `claude/website-welten`, noch nicht veröffentlicht)
+- Ziel: Die Startseite zeigt durch eine Reise beim Scrollen, was das Studio kann.
+- Neu gemacht: Startseite DE/EN als Reise durch fünf Welten (`assets/reise.css`, `reise.js`, `assets/reise/`), darunter Leistungen, Beispiele, Ablauf, Apps, Projekte, Kontakt. Dritte Leistung „Bei Google gefunden werden“ auf Start und Leistungen (DE/EN, auch in den JSON-LD-Angaben). Sitemap-Datum der vier Seiten.
+- Geprüft: HTML-Validierung, JSON-LD, interne Links und Anker, Handy- und Desktop-Breite in Chromium, keine fremden Adressen. Nicht auf einem echten iPhone geprüft.
+- Datenmenge bei ganzer Reise: Handy etwa 26 MB, großer Bildschirm etwa 44 MB, lädt in Etappen.
+- Nächster Schritt: Freigabe von Champ, dann nach `main`.
+
 ## 2026-12-30 01:30 – Claude
 - Ziel: Champ findet die Website unter „Two Diamond Studio“ (ohne s) nicht auf Seite 1.
 - Gemessen (google.de, ohne Personalisierung `pws=0`): „2 diamond studio“, „2 diamonds studio“, „to diamond studio“ Platz 1; „two diamond studio“ nicht auf Seite 1 (vorn: doublediamond.studio), obwohl Google die Startseite mit `alternateName` am 27.12. gelesen hat.
