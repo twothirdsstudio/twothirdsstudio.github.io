@@ -29,13 +29,14 @@ const fine=w=>{if(SPAR||w.fine||!w.n)return;w.fine=1;get(w,'fein').catch(()=>set
 let vw,vh,pr;const size=()=>{vw=st.clientWidth;vh=st.clientHeight;pr=Math.min(devicePixelRatio||1,2);cv.width=vw*pr;cv.height=vh*pr;dirty=true};
 // b: Bild, h: Höhe in px, fx/fy: Punkt im Bild, X/Y: wo er auf dem Schirm liegt
 const put=(b,h,fx,fy,X,Y,al,edge)=>{if(!b||al<=0)return;const w=h*16/9,x=X-fx*w,y=Y-fy*h;cx.globalAlpha=al;cx.drawImage(b,x,y,w,h);cx.globalAlpha=1;
- if(edge)for(const[y0,y1]of[[y-1,y+h*.2],[y+h+1,y+h*.86]]){const g=cx.createLinearGradient(0,y0,0,y1);g.addColorStop(0,'#050505');g.addColorStop(1,'#05050500');cx.fillStyle=g;cx.fillRect(0,Math.min(y0,y1),vw,Math.abs(y1-y0))}};
+ if(edge===2)for(const[x0,x1]of[[x-1,x+w*.09],[x+w+1,x+w*.91]]){const g=cx.createLinearGradient(x0,0,x1,0);g.addColorStop(0,'#050505');g.addColorStop(1,'#05050500');cx.fillStyle=g;cx.fillRect(Math.min(x0,x1),y-1,Math.abs(x1-x0),h+2)}
+ if(edge)for(const[y0,y1]of[[y-1,y+h*.2],[y+h+1,y+h*.86]]){const g=cx.createLinearGradient(0,y0,0,y1);g.addColorStop(0,'#050505');g.addColorStop(1,'#05050500');cx.fillStyle=g;edge===2?cx.fillRect(x-1,Math.min(y0,y1),w+2,Math.abs(y1-y0)):cx.fillRect(0,Math.min(y0,y1),vw,Math.abs(y1-y0))}};
 // Lage je Welt: [Höhe, Punkt x, Punkt y, Schirm x, Schirm y]
 const geo=(k,t)=>{const tall=vw/vh<1.35,cover=Math.max(vh,vw*9/16),lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t));
  const full=[cover,.5,.5,vw/2,vh/2],low=vh*.68;
  const flower=tall?[Math.max(vh*.64,vw*9/16),vw/vh>.8?.5:.7,.5,vw/2,low]:full;
  const whole=tall?[Math.max(Math.min(vw*1.5,vh*.62),vw*9/16),vw/vh>.8?.5:.575,.5,vw/2,low]:full;
- const parts=tall?[Math.min(vw*9/16/.86,vh*.8),.503,.5,vw/2,vh*.66]:[Math.min(cover,vw*9/16/.84),.5,.5,vw/2,vh/2];
+ const parts=vw/vh<.8?[Math.min(vh*.65,vw*1.24),.503,.5,vw/2,vh*.52]:tall?[Math.min(vw*9/16/.86,vh*.8),.503,.5,vw/2,vh*.66]:[Math.min(cover,vw*9/16/.84),.5,.5,vw/2,vh/2];
  const auto=tall?[Math.max(vw*9/16*(vw/vh>.8?1:1.04),0),.5,.5,vw/2,vh*.62]:[cover,.5,.5,vw/2,vh/2];
  if(k===0)return flower;if(k===2)return lerp(whole,parts,es(seg(t,0,.7)));if(k==='auto')return auto;const brot=tall?[Math.max(Math.min(vh*.6,vw*.97),vw*9/16),vw/vh>.8?.5:.64,.5,vw/2,vh*.66]:full;if(k===5||k===6)return brot;
  if(k>6){const wh=Math.min(vw*9/16/.58,vh*.74),wand=tall?[wh,.685,.47,Math.max(vw/2,vw-.315*wh*16/9),vh*.69]:full,sturm=[cover,.5,.5,vw/2,vh/2];return k===7?lerp(brot,sturm,es(seg(t,0,.3))):lerp(sturm,wand,es(seg(t,.35,.95)))}if(k===4){const ins=[cover,vw/vh<.8?.45:.5,.5,vw/2,vh/2];return t<.5?lerp(auto,ins,es(seg(t,0,.3))):lerp(ins,brot,es(seg(t,.66,1)))}
@@ -44,12 +45,15 @@ const geo=(k,t)=>{const tall=vw/vh<1.35,cover=Math.max(vh,vw*9/16),lerp=(a,b,t)=
 // [Größe, x, y] bezogen auf ein 640x360-Bild, gemessen an den Übergängen
 const VOR={2:[1.0235,-2.05,-2.51],4:[1.0183,5.86,5.65]},NACH={0:[1.105,-4.7,3.55],3:[1.032,6.19,5.21]};
 const RX=[.42,.561,.686,.812,.95],RY=[.14,.373,.61,.84];
+// Am Handy kippt die Uhr beim Zerlegen schräg ins Hochformat, dadurch bleibt sie nah
+const TILT=.8,dreh=(k,t)=>vw/vh>=.8?0:k===2?TILT*es(seg(t,0,.7)):k===3?TILT*(1-es(seg(t,0,.4))):0;
 const draw=p=>{cx.setTransform(pr,0,0,pr,0,0);cx.fillStyle='#050505';cx.fillRect(0,0,vw,vh);
  const welt=(w,k)=>{const al=k?seg(p,w.a-.012,w.a):1;if(al<=0||(W[k+1]&&p>=W[k+1].a&&W[k+1].bmp.size))return;
   const t=seg(p,w.a,w.b),g=geo(k,t),c=t<.5?VOR[k]:NACH[k];
   // Anfang und Ende der Videos werden auf das Nachbarbild ausgerichtet, damit beim Wechsel nichts springt
   if(c){const q=t<.5?1-es(seg(t,0,.25)):es(seg(t,.75,1)),h=g[0];g[3]+=(.5-g[1])*h*16/9+c[1]*q*h/360;g[4]+=(.5-g[2])*h+c[2]*q*h/360;g[1]=g[2]=.5;g[0]=h*mix(1,c[0],q)}
-  put(near(w),...g,al,g[0]<vh-1||(vw/vh<1.35&&g[4]-g[2]*g[0]>1))};
+  const d=dreh(k,t);if(d){cx.save();cx.translate(g[3],g[4]);cx.rotate(d);cx.translate(-g[3],-g[4])}
+  put(near(w),...g,al,d?2:g[0]<vh-1||(vw/vh<1.35&&g[4]-g[2]*g[0]>1));if(d)cx.restore()};
  if(!(car[1]&&p>=W[3].b))W.slice(0,4).forEach(welt);
  if(car[1]&&p>W[3].b-.006&&!(p>=W[4].a&&W[4].bmp.size)){const t=es(seg(p,CA,CB)),G=geo('auto',1),zo=vw/vh<.8?1+.95*es(seg(p,CA-.0133,CA+.01))*(1-es(seg(p,CB-.01,CB+.0133))):1,h=G[0]*zo,Y=G[4],w=h*16/9,ff=mix(.29,.71,t),X=vw/2-(mix(.5,ff,(zo-1)/.95)-.5)*w,x=X-w/2,y=Y-h/2,al=seg(p,W[3].b-.006,W[3].b);put(car[0],h,.5,.5,X,Y,al,h<vh-1);
   if(t>0){const e=x+w*mix(.055,.945,t),N=90,jag=i=>(Math.sin(i*.55+t*40)*.0022+Math.sin(i*1.7-t*63)*.0014+Math.sin(i*4.3+t*90)*.0007)*w;
@@ -73,5 +77,11 @@ let P=-1,zt=0;const goal=()=>weg(cl(scrollY/(tr.offsetHeight-st.offsetHeight)));
 const tick=now=>{const dt=Math.min(50,now-zt||16);zt=now;const g=goal();if(P<0||calm)P=g;const d=g-P;if(Math.abs(d)>1e-5){dir=d>0?1:-1;P+=d*(1-Math.exp(-dt/130));dirty=true}else P=g;
  if(dirty){dirty=false;W.forEach(w=>{w.at=Math.round(seg(P,w.a,w.b)*Math.max(0,w.n-1));w.on=P>w.a-.05&&P<w.b+.05;if(P>w.a-.45&&P<w.b+.1)fine(w);if(w.n)feed(w)});draw(P);text(P)}
  requestAnimationFrame(tick)};
-addEventListener('resize',size);size();requestAnimationFrame(tick)
+// Im Hochformat schrumpft eine Überschrift, bis der Text über dem Bild endet (auch bei großer Schrift im Handy)
+const FREI=[.43,.42,.4,.46,.42,.4,.42];
+const fit=()=>{const tall=vw/vh<1.35;T.forEach((e,i)=>{let k=1;e.style.setProperty('--k',k);if(!tall)return;
+ let m=vh*FREI[i];if(i>4){const[H,,fy,,Y]=geo(8,1);m=Y-(fy-.13)*H-14}if(!i)m-=14;
+ while(k>.56&&(e.offsetTop+e.offsetHeight>m||e.scrollWidth>e.clientWidth)){k-=.04;e.style.setProperty('--k',k)}})};
+const los=()=>st.classList.toggle('los',scrollY>12);addEventListener('scroll',los,{passive:true});los();
+addEventListener('resize',()=>{size();fit()});size();fit();document.fonts?.ready.then(fit);requestAnimationFrame(tick)
 }
