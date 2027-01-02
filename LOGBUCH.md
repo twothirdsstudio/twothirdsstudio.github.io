@@ -2,6 +2,11 @@
 
 Neuester Eintrag oben.
 
+## 2027-01-02 – Claude
+- Ziel: Website wirkt aus einem Guss, der Wechsel von der Startseite auf die Unterseiten fällt nicht mehr auf.
+- Neu gemacht: `style.css` im Aussehen der Startseite (alle Unterseiten samt 404), gleiche Fußzeile überall, „Zur Startseite“ auf Leistungen. Abschnitt Beispiele entfernt. Google-Paket neu formuliert (DE/EN). Neue Vorschaubilder `og.jpg`, `og-en.jpg`. Alter Studioname in den Beschreibungen ersetzt.
+- Geprüft: HTML-Validierung, JSON-LD, interne Links und Anker, Handy- und Desktop-Breite in Chromium.
+
 ## 2027-01-01 – Claude
 - Ziel: Die Startseite zeigt durch eine Reise beim Scrollen, was das Studio kann.
 - Neu gemacht: Startseite DE/EN als Reise durch fünf Welten (`assets/reise.css`, `reise.js`, `assets/reise/`), darunter Leistungen, Beispiele, Ablauf, Apps, Projekte, Kontakt. Dritte Leistung „Bei Google gefunden werden“ auf Start und Leistungen (DE/EN, auch in den JSON-LD-Angaben). Sitemap-Datum der vier Seiten.
